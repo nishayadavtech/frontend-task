@@ -1,0 +1,139 @@
+.dashboard-root {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6f9;
+  font-family: Arial;
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: #0f1724;
+  color: white;
+  padding: 20px;
+  transition: 0.2s;
+  overflow: hidden;
+}
+
+.sidebar.open { width: 240px; }
+.sidebar.closed { width: 70px; }
+
+.brand {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.brand h1 {
+  font-size: 18px;
+}
+
+.toggle-btn {
+  font-size: 20px;
+  background: none;
+  border: none;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.menu a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  color: #ddd;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.menu a:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.sidebar.closed .label {
+  display: none;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.search {
+  padding: 7px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.add-btn {
+  padding: 8px 12px;
+  background: #0f1724;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.muted { color: gray; font-size: 13px; }
+.big { font-size: 22px; font-weight: bold; }
+
+/* TABLE */
+.user-table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.user-table th {
+  background: #0f1724;
+  color: white;
+  padding: 12px;
+}
+
+.user-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.pill {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.pill.active { background: #e0f7ef; color: #0b8a55; }
+.pill.inactive { background: #ffe4e6; color: #b91c1c; }
+.pill.pending { background: #fff6d4; color: #a16207; }
+
+.btn {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
